@@ -1,0 +1,8 @@
+**Table 5. TAX4CS governance tiers and regulatory alignment**
+
+| Governance Tier      | Primary Stakeholder                 | Required XAI & Metric Output                                                    | Regulatory Alignment                                                                                                   |
+|:---------------------|:------------------------------------|:--------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------|
+| Tier 1: Development  | Data Scientists & Model Engineers   | ROC-AUC, Gini, ECL, ECE, EOD, Pareto frontier                                   | RBI Model Risk circular: documented objectives, sensitivity analysis, change control                                   |
+| Tier 2: Auditing     | Risk Officers & Compliance Auditors | Global SHAP feature rankings, likelihood-ratio fairness tests                   | RBI Model Risk circular: independent validation, annual back-testing, bias/discrimination review and reporting to RMCB |
+| Tier 3: Underwriting | Front-line Loan Officers            | Local SHAP waterfall plots, counterfactual proximity and sparsity per applicant | RBI Digital Lending Directions 2025: ethical AI, Fair Practices Code                                                   |
+| Tier 4: Recourse     | Rejected Applicants                 | Validity rate, actionability compliance, fairness of recourse                   | RBI Digital Lending Directions 2025: grievance redressal, RBI Ombudsman                                                |
